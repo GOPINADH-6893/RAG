@@ -1,0 +1,25 @@
+# Core dependencies
+langchain>=0.1.0
+langchain-community>=0.0.20
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+
+# Document loaders
+pypdf>=3.17.0
+python-docx>=0.8.11
+openpyxl>=3.1.0
+unstructured>=0.10.0
+
+# ML models (CPU-optimized)
+transformers>=4.35.0
+torch>=2.0.0  # CPU version
+accelerate>=0.24.0
+optimum[onnxruntime]>=1.14.0  # For quantization
+
+# Ollama & Web search
+ollama>=0.1.0
+duckduckgo-search>=4.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0
